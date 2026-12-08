@@ -38,6 +38,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   line-height: 1.65;
+  word-break: keep-all;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -252,7 +253,7 @@ code {
   margin: 0 0 18px;
   font-size: 0.98rem;
   color: var(--ink-2);
-  max-width: 820px;
+  max-width: 960px;
 }
 
 .hero-meta {
@@ -347,7 +348,7 @@ code {
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
 }
 
 .info-card h2 {
