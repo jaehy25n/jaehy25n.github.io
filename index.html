@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김재현 | Robotics · AI Planning Portfolio</title>
+  <meta name="description" content="물리적 제약을 수식과 데이터로 정의하고, 시뮬레이션과 실물의 간극을 좁히는 로보틱스·AI 계획 엔지니어 김재현의 포트폴리오" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>김재현</span>
+        <span class="brand-sub">Robotics · AI Planning</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="프로젝트 바로가기">
+        <button class="nav-pill active" data-target="sec-jaispick">01 Jais-Pick</button>
+        <button class="nav-pill" data-target="sec-maga">02 MAGA</button>
+        <button class="nav-pill" data-target="sec-thesis">03 졸업논문</button>
+        <button class="nav-pill" data-target="sec-archive">04 아카이브</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="mode-switch" role="group" aria-label="보기 방식 전환">
+          <button class="mode-btn active" data-mode="scroll" title="전체 스크롤로 보기">스크롤</button>
+          <button class="mode-btn" data-mode="tab" title="프로젝트별 탭으로 보기">탭 전환</button>
+        </div>
+        <a class="btn-pdf" href="assets/포트폴리오_김재현.pdf" download>PDF 다운로드</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-eyebrow">Robotics · AI Planning · Engineering Verification</div>
+      <h1>물리적 제약을 수식과 데이터로 정의하고,<br />시뮬레이션과 실물의 간극을 좁히는 엔지니어</h1>
+      <p class="hero-desc">
+        기구학·역학 계산으로 문제의 성립 범위를 먼저 가르고, 모델·알고리즘 설계 결과를 시뮬레이션과 실물 계측으로 대조해 개선해 왔습니다.
+      </p>
+      <div class="hero-meta">
+        <span><strong>김재현</strong> (Jae Hyeon Kim)</span>
+        <span class="meta-sep">|</span>
+        <a href="https://github.com/jaehy25n" target="_blank" rel="noopener">GitHub: github.com/jaehy25n</a>
+        <span class="meta-sep">|</span>
+        <a href="mailto:wogus061@naver.com">Email: wogus061@naver.com</a>
+        <span class="meta-sep">|</span>
+        <a href="https://app.notion.com/p/42ac9f99439c8113a593df67ee21795a" target="_blank" rel="noopener">Notion 포트폴리오</a>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <section class="kpi-grid" aria-label="핵심 정량 성과">
+      <div class="kpi-card blue">
+        <div class="kpi-label">유효 파지 후보 도달률</div>
+        <div class="kpi-value">0~2 → 199~200 / 200</div>
+        <div class="kpi-sub">재학습 없는 5축 디노이징 투영 (엄격 IK 300/300)</div>
+      </div>
+      <div class="kpi-card green">
+        <div class="kpi-label">Jetson Orin Nano 3객체 계획 시간</div>
+        <div class="kpi-value">246 → 53 → 19초</div>
+        <div class="kpi-sub">닫힌 꼴 IK · H200 분리 · 동시 생성 (약 13배 단축)</div>
+      </div>
+      <div class="kpi-card purple">
+        <div class="kpi-label">제동 충격 해석 기반 핀 재설계</div>
+        <div class="kpi-value">SF 0.42 → 1.82</div>
+        <div class="kpi-sub">SIMULIA Explicit Dynamics 충격 기준 안전계수 확보</div>
+      </div>
+    </section>
+
+    <!-- Profile & Tech Stack -->
+    <section class="profile-grid" aria-label="학력 및 기술 스택">
+      <div class="info-card">
+        <h2>🎓 학력 · 교육 · 자격</h2>
+        <ul class="info-list">
+          <li><strong>홍익대학교</strong> 기계시스템디자인공학과 졸업 (2017.03–2024.08 · 3.64/4.5)</li>
+          <li><strong>SSAFY 15기</strong> (2026.01–현재) · <strong>H-Mobility</strong> 자율주행(2024)·로보틱스(2026)</li>
+          <li><strong>CATIA 첨단 모빌리티 스쿨 2기</strong> (960시간, 2025.07–2026.01 · 다쏘시스템)</li>
+          <li><strong>일반기계기사</strong> (2026.09) · <strong>CATIA V5 Associate</strong> (Part·Surface) · <strong>OPIc IM2</strong></li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h2>🛠️ 핵심 기술 스택</h2>
+        <div>
+          <div class="stack-row">
+            <span class="stack-cat">SW · Robotics</span>
+            <span class="tag">Python</span>
+            <span class="tag">ROS 2 Humble</span>
+            <span class="tag">Isaac Sim</span>
+            <span class="tag">OMPL / coal</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Jetson Orin Nano</span>
+            <span class="tag">Django / DRF</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-cat">CAD · CAE · Test</span>
+            <span class="tag">CATIA V5/V6</span>
+            <span class="tag">NX</span>
+            <span class="tag">SIMULIA (Explicit)</span>
+            <span class="tag">COMSOL</span>
+            <span class="tag">STAR-CCM+</span>
+            <span class="tag">MATLAB</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-cat">핵심 엔지니어링</span>
+            <span class="tag">5축 기구학·IK</span>
+            <span class="tag">확산 파지 투영</span>
+            <span class="tag">접촉 역학 판정</span>
+            <span class="tag">실물 오차 분해</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01. Jais-Pick ==================== -->
+    <section id="sec-jaispick" class="section tab-active">
+      <div class="section-header">
+        <h2 class="section-title"><span class="sec-num">01</span> Jais-Pick — 5축 로봇팔 트레이 키팅 (주력)</h2>
+        <span class="section-meta">SSAFY 15기 × 자이스웍스 기업연계 (6인, 2026.10–진행 중) · 담당: 파지 후보·모션 계획 및 실물 오차 분해</span>
+      </div>
+
+      <!-- 30-sec Summary Table -->
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>단계</th>
+                <th>핵심 문제</th>
+                <th>해결 방법</th>
+                <th>정량 결과</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>① 작업공간</strong></td>
+                <td>수직 접근 85–167 mm 한계</td>
+                <td>실물 마찰 확인 → 기울여 파지·xy+yaw 안착 전환</td>
+                <td><strong>반경 +70 mm 확장</strong>, MVP 12/12 통과</td>
+              </tr>
+              <tr>
+                <td><strong>② 파지 생성</strong></td>
+                <td>6DoF 확산 모델 5축 불일치</td>
+                <td>재학습 없는 디노이징(<code>x̂₀</code>) 5축 투영 + 가운데 맞춤(v3)</td>
+                <td>후보 <strong>0~2→199~200/200</strong>, IK <strong>300/300</strong>, 치우침 <strong>45→5%</strong></td>
+              </tr>
+              <tr>
+                <td><strong>③ 접촉 검증</strong></td>
+                <td>손 안 자세 미관측 · 마찰 불확실</td>
+                <td>패드 닫힘 방향 폭 감소 정렬 + 이중 마찰원뿔(<code>μ=0.5/0.01</code>)</td>
+                <td>실물 엄격 통과 <strong>169건 중 162건(96%)</strong> 트레이 운반</td>
+              </tr>
+              <tr>
+                <td><strong>④ 엣지 계획</strong></td>
+                <td>Orin Nano 3객체 계획 246초</td>
+                <td>닫힌 꼴 IK(<code>0.1s</code>) · OMPL+coal 채택 · H200 분리 · 동시 생성</td>
+                <td><strong>246초 → 53초 → 19초</strong> (약 13배 단축)</td>
+              </tr>
+              <tr>
+                <td><strong>⑤ 실물 오차</strong></td>
+                <td>카메라 오차와 서보 기구학 오차 혼재</td>
+                <td>그리퍼 끝 핀(볼펜촉) 꼭짓점 교시 실험 (51점 재현)</td>
+                <td>1번 관절 <strong><code>×1.053 − 1.37°</code> (식별성 0.995)</strong> 분리 규명</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Stage 1 -->
+      <div class="card">
+        <h3 class="stage-title"><span class="stage-badge">1</span> 문제 정의와 작업공간 전환</h3>
+        <div class="split">
+          <ul class="bullets">
+            <li><strong>실용 범위 설정:</strong> 5축 팔(DOFBOT Pro) 기구학 한계와 기한을 고려해 테이블 위 직립(z축 수직), xy 위치·yaw 회전 랜덤으로 과제 범위를 정의</li>
+            <li><strong>수직 접근 한계 계산:</strong> 팔 평면 <code>(r, h)</code> 분석 결과, 수직 손 도달은 밑동 앞 <strong>85–167 mm 좁은 띠(최대 높이 37.2 mm)</strong>에 불과해 현실적 운용 불가 판정</li>
+            <li><strong>작업 조건 전환:</strong> 3D 프린팅 실물의 낮은 마찰 특성을 확인해 <strong>기울여 파지 · xy+yaw 안착</strong>으로 전환, 반경 바깥 <strong>약 70 mm</strong> 작업 범위 확장</li>
+            <li><strong>MVP 검증:</strong> 좁힌 조건에서 Isaac Sim 12회 연속 칸 기준 <strong>1.35 mm · 1.93° 이내</strong> 통과</li>
+          </ul>
+          <figure class="fig">
+            <img src="assets/arm_pitch_map_3d_clean.png" alt="5축 팔 평면 (r, h)별 손 기울기 3D 분포" loading="lazy" />
+            <figcaption>5축 팔 평면 (r, h)별 가능한 손 기울기(pitch) 분포 및 작업공간 확장 분석 (클릭하여 확대)</figcaption>
+          </figure>
+        </div>
+        <details class="extra">
+          <summary>보조 분석 그래프 보기 (수직 한계 모식도 · 2D 손 기울기 등고선 지도)</summary>
+          <div class="extra-grid">
+            <figure class="fig">
+              <img src="assets/kit_vertical.png" alt="수직 손 높이 한계 모식도" loading="lazy" />
+              <figcaption>1차 계산: Arm4 한계(-90°)로 인한 수직 손 도달 제한 (최대 높이 37.2 mm)</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/kit_map.png" alt="(r,h) 손 기울기 등고선 지도" loading="lazy" />
+              <figcaption>팔 평면 (r, h)별 가능한 손 기울기 등고선 지도 (2D)</figcaption>
+            </figure>
+          </div>
+        </details>
+      </div>
+
+      <!-- Stage 2 -->
+      <div class="card">
+        <h3 class="stage-title"><span class="stage-badge">2</span> 확산 파지 생성 모델(GraspGenX)의 5축 기구학 투영</h3>
+        <div class="split">
+          <ul class="bullets">
+            <li><strong>핵심 병목 (측도 0 문제):</strong> 6DoF 확산 모델(GraspGenX)은 3D 공간 전체로 자세를 생성하나, 5축 팔의 손 롤 축은 <strong>베이스 z축과 TCP를 지나는 세로 평면</strong> 안에만 놓일 수 있어 200개 중 <strong>0–2개</strong>만 실행 가능</li>
+            <li><strong>재학습 없는 디노이징 투영:</strong> 디노이징 단계마다 최종 자세 추정치(<code>x̂₀</code>)를 <strong>① 세로 평면 구속, ② (r, h)별 손 기울기 구간, ③ 손 롤 자유</strong> 조건으로 투영 후 노이즈 역산</li>
+            <li><strong>가운데 맞춤(v3) &amp; 정량 성과:</strong> 투영 편심(<code>-14.2 mm</code>)을 교정해 윗면 치우친 후보 <strong>45% → 5%</strong> 감소, 유효 후보 <strong>0~2 → 199~200/200</strong>, 계획기 엄격 IK <strong>120 중 1 → 상위 300/300</strong> 통과</li>
+          </ul>
+          <figure class="fig">
+            <img src="assets/plate_ggx_pair.png" alt="GraspGenX 5축 투영 파이프라인 및 제약 전후 3D 파지 분포" loading="lazy" />
+            <figcaption>재학습 없는 확산 20단계 투영 파이프라인 &amp; 제약 없음(주황) vs 5축 투영(파랑) 3D 분포 (클릭하여 확대)</figcaption>
+          </figure>
+        </div>
+        <details class="extra">
+          <summary>보조 분석 그래프 보기 (5축 실행 가능 후보 수 · 판별기 점수 정량 비교)</summary>
+          <div class="extra-single">
+            <figure class="fig">
+              <img src="assets/ggx_metrics.png" alt="5축 실행 가능 후보 수 및 판별기 점수 비교" loading="lazy" />
+              <figcaption>5축 실행 가능 후보 수 및 판별기 점수 비교</figcaption>
+            </figure>
+          </div>
+        </details>
+      </div>
+
+      <!-- Stage 3 -->
+      <div class="card">
+        <h3 class="stage-title"><span class="stage-badge">3</span> 접촉 역학 기반 안정 파지 검증 (실물 96% 운반 달성)</h3>
+        <div class="split">
+          <ul class="bullets">
+            <li><strong>설계 전제:</strong> 카메라가 그리퍼 안을 볼 수 없고 이방성 3D 프린팅 표면의 마찰 실측도 별도 과제이므로, 추가 인지·마찰 측정 없이 계획 단계에서 손 안 정렬을 예측</li>
+            <li><strong>폭 감소 정렬 원리:</strong> 평행 2지 그리퍼가 닫힐 때 물체가 스스로 중심에 정렬되도록 <strong>패드 닫힘 방향 폭 감소 정렬 원리</strong>로 도착 면과 경계 여유를 산출</li>
+            <li><strong>이중 마찰원뿔 &amp; 실물 검증:</strong> <strong>보통(<code>μ=0.5</code>)·엄격(<code>μ=0.01</code>) 이중 마찰원뿔</strong> 평형 추적으로 후보 선별 및 닫기 폭 결정 → <strong>실물 쥠 173건 중 엄격 통과 169건의 96%(162건)가 트레이까지 운반</strong></li>
+          </ul>
+          <div class="fig-stack">
+            <figure class="fig">
+              <img src="assets/fig03_width_map_3d_clean.png" alt="접근 자세별 파지 가능 폭 분포" loading="lazy" />
+              <figcaption>접근 자세별 파지 가능 폭 분포 (3D 폭 지도)</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/fig08_cone_cases_clean.png" alt="접촉점별 마찰원뿔 평형 추적" loading="lazy" />
+              <figcaption>접촉점별 마찰원뿔 평형 추적: (a) 평형 · (b) 한쪽 회전 · (c) 양쪽 미끄러짐</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 4 -->
+      <div class="card">
+        <h3 class="stage-title"><span class="stage-badge">4</span> 경로 판정 비교 및 Jetson Orin Nano 계획 시간 단축 (246초 → 19초)</h3>
+        <div class="split">
+          <ul class="bullets">
+            <li><strong>플래너 7종 비교 &amp; 배제 근거:</strong> 닫힌 꼴 IK 적용(<strong>11.8 → 0.1초</strong>), 7종 비교 후 직선 우선 + <strong>OMPL RRT-Connect + coal</strong>(<strong>190/190</strong> 통과) 채택 (<code>cuRobo</code>는 비충돌 48% 오판으로 배제)</li>
+            <li><strong>단계적 연산 단축:</strong> 생성 모델 H200 분리·중복 제거로 <strong>246 → 53초</strong>, 닫힌 꼴 계산·물체별 동시 생성으로 Orin 3객체 계획 <strong>19초</strong> 단축 (약 <strong>13배</strong>)</li>
+            <li><strong>샘플러 품질 트레이드오프:</strong> 고속 샘플러(DDIM-5 등) 비교 결과 생성 시간(2.07→0.65s)보다 후보 품질이 계획 성공(<strong>32/33 vs 30/33</strong>)을 좌우함을 확인해 <strong>DDPM-20 유지</strong></li>
+          </ul>
+          <figure class="fig">
+            <img src="assets/orin_plan_time.png" alt="Jetson Orin Nano 3객체 모션 계획 시간 단축 추이" loading="lazy" />
+            <figcaption>Jetson Orin Nano 3객체 모션 계획 시간 단축 추이 (246초 → 53초 → 19초)</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Stage 5 -->
+      <div class="card">
+        <h3 class="stage-title"><span class="stage-badge">5</span> 실물 오차 분해 — 핀(볼펜촉) 꼭짓점 교시 실험</h3>
+        <div class="split">
+          <ul class="bullets">
+            <li><strong>독립 기준 실험 설계:</strong> 카메라 오차와 서보 기구학 오차를 분리하기 위해 그리퍼 끝에 핀(볼펜촉)을 고정하고 토크를 끈 채 트레이 꼭짓점을 직접 찍어 FK 좌표를 대조</li>
+            <li><strong>반복 재현 검증:</strong> 초기 <strong>5시행 20점</strong>, 다른 날 손 기울기 변경 포함 <strong>7시행 51점</strong> 재현 실험으로 오차 벡터 분포 계측</li>
+            <li><strong>관절 오차식 도출:</strong> <strong>1번 관절 실제 ≈ 읽은 각 × 1.053 − 1.37° (식별성 0.995)</strong>의 배율·오프셋 경향을 규명해 카메라 오차와 서보 기구학 오차를 정량 분리</li>
+          </ul>
+          <figure class="fig">
+            <img src="assets/plate_teach_pair.png" alt="핀 꼭짓점 교시 51점 오차 벡터 및 1번 관절 비선형 오차 경향" loading="lazy" />
+            <figcaption>핀 꼭짓점 교시 (7시행 51점 오차 벡터) &amp; 1번 관절 비선형 오차 경향 (클릭하여 확대)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. MAGA ==================== -->
+    <section id="sec-maga" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="sec-num">02</span> MAGA — 형상 맞춤 이동모듈 핀 설계 · 제동 충격 해석</h2>
+        <span class="section-meta">CATIA 첨단 모빌리티 스쿨 캡스톤 (5인, 2025.10–2026.01) · 담당: 핀 모듈 상세설계 및 충격 구조해석</span>
+      </div>
+
+      <div class="card">
+        <div class="split top-align">
+          <div>
+            <ul class="bullets">
+              <li><strong>기구 상세설계:</strong> 다양한 형상의 적재물을 핀 배열로 감싸 고정하고 하중 제거 시 복귀하는 메커니즘 고안 (핀·스프링·블로커·픽서·하우징 8종, 시판 부품 규격·체결 단순화 반영)</li>
+              <li><strong>충격 해석 기준 채택:</strong> 정적 하중과 제동 관성 충격(<strong>30 km/h → 2초 정지, 초기속도 0.5 m/s</strong>)을 모두 검토해 더 가혹한 충격 조건을 설계 기준으로 채택</li>
+              <li><strong>설계 변경 &amp; 제조성 재검토:</strong> 초기 AL6061-T6 Ø10 핀 항복 초과(SF 0.42) 확인 → 재질·직경(Ø15)·배열(61→37개) 재설계로 <strong>안전계수 1.82</strong> 확보 (사후 MS1200 봉재 조달 한계를 짚어 SCM440 등 대안 검토)</li>
+            </ul>
+            <div class="table-wrap mt-14">
+              <table class="table-compact">
+                <thead>
+                  <tr>
+                    <th>검토 항목</th>
+                    <th>초기 설계</th>
+                    <th>개선 설계</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>적용 재질</td>
+                    <td>AL6061-T6</td>
+                    <td>MS1200 물성</td>
+                  </tr>
+                  <tr>
+                    <td>핀 직경 · 개수</td>
+                    <td>Ø10 mm · 61개</td>
+                    <td><strong>Ø15 mm · 37개</strong></td>
+                  </tr>
+                  <tr>
+                    <td>최대 응력 / 항복</td>
+                    <td>651 / 276 MPa</td>
+                    <td><strong>603 / 1,100 MPa</strong></td>
+                  </tr>
+                  <tr>
+                    <td>안전계수 (SF)</td>
+                    <td>0.42 (항복 초과)</td>
+                    <td><strong>1.82</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="fig-grid-2x2">
+            <figure class="fig">
+              <img src="assets/maga_render.jpg" alt="CATIA 형상 맞춤 이동모듈 전체 어셈블리" loading="lazy" />
+              <figcaption>CATIA 이동모듈 전체 어셈블리</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/ppt_s05_1.png" alt="SIMULIA Explicit 제동 충격 응력 분포" loading="lazy" />
+              <figcaption>SIMULIA Explicit 충격 응력 분포</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/maga_bom.jpg" alt="이동모듈 초기 설계 BOM 14종" loading="lazy" />
+              <figcaption>이동모듈 초기 설계 BOM (14종)</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/maga_mesh.jpg" alt="메시 크기별 해석 수렴성 검증" loading="lazy" />
+              <figcaption>메시 크기별 응력 수렴성 검증</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. 졸업논문 ==================== -->
+    <section id="sec-thesis" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="sec-num">03</span> 졸업논문 — 유체투과 음향 메타구조 방음패널 (1저자)</h2>
+        <span class="section-meta">홍익대학교 기계시스템종합설계 (5인 공저·1저자, 2023-1, A+) · 담당: 음향·유동 해석 및 임피던스관 실측 대조</span>
+      </div>
+
+      <div class="card">
+        <div class="split top-align">
+          <div>
+            <ul class="bullets">
+              <li><strong>수행 목표:</strong> 자연환기 유로를 유지하면서 <strong>200–500 Hz 저주파 소음</strong> 투과를 줄이는 나선형 격벽 공명기 메타구조 방음패널 설계 및 실험 대조</li>
+              <li><strong>해석 설계:</strong> COMSOL 설계변수 6종 파라메트릭 스터디로 단위체(<code>N=4, 2rc=250 mm</code>) 도출, STAR-CCM+ 교실 체적(178.25 m³)·KS F 2921 2 Pa 차압 조건 환기율 검증</li>
+              <li><strong>실물 계측 대조:</strong> 3D 프린팅 시편의 <strong>4-마이크로폰 임피던스관 시험</strong> 및 MATLAB 음압분리법 후처리로 해석 투과손실(TL) 곡선과 대조</li>
+            </ul>
+            <div class="table-wrap mt-14">
+              <table class="table-compact">
+                <thead>
+                  <tr>
+                    <th>항목</th>
+                    <th>확인 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>교실 환기율 (CFD)</td>
+                    <td><strong>ACH 0.598 회/h</strong> (목표 ≥ 0.5 충족)</td>
+                  </tr>
+                  <tr>
+                    <td>차음 대역 (FEM)</td>
+                    <td>TL ≥ 20 dB 구간 <strong>206.8–534.2 Hz</strong></td>
+                  </tr>
+                  <tr>
+                    <td>해석 ↔ 시험 비교</td>
+                    <td>peak·bottom 대역 경향 일치 (대조군 대비 우위)</td>
+                  </tr>
+                  <tr>
+                    <td>편차 원인 규명</td>
+                    <td>강체벽 가정(시편 진동), 3D 적층 완성도, 챔버 반사파</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="fig-grid-2x2">
+            <figure class="fig">
+              <img src="assets/ppt_s06_4.png" alt="COMSOL 메타구조 음향해석 모델" loading="lazy" />
+              <figcaption>COMSOL 메타구조 음향해석 모델</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/ppt_s06_2.png" alt="STAR-CCM+ 교실 환기 유동해석" loading="lazy" />
+              <figcaption>STAR-CCM+ 교실 환기 유동 (ACH 0.598)</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/ppt_s06_3.png" alt="4-마이크로폰 임피던스관 시험 장치" loading="lazy" />
+              <figcaption>4-마이크로폰 임피던스관 실물 장치</figcaption>
+            </figure>
+            <figure class="fig">
+              <img src="assets/ppt_s06_1.png" alt="해석 vs 실험 투과손실 비교 그래프" loading="lazy" />
+              <figcaption>해석(빨강) vs 실험(파랑) 투과손실(TL)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. 기타 프로젝트 아카이브 ==================== -->
+    <section id="sec-archive" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="sec-num">04</span> 기타 수행 프로젝트 아카이브</h2>
+        <span class="section-meta">SW·로보틱스·AI (4건) 및 학부 기계·시스템 설계 (3건)</span>
+      </div>
+
+      <div class="card">
+        <h3 class="sub-label">SW · 로보틱스 · AI 프로젝트 (SSAFY 15기 &amp; H-Mobility)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 24%;">프로젝트 · 기간</th>
+                <th style="width: 20%;">사용 기술</th>
+                <th>담당 역할 및 수행 내용 요약</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>마법공학 데이터 수집기</strong><br /><span style="color:var(--muted);font-size:0.78rem;">SSAFY 특화 · 5인 · 2026.08–09</span></td>
+                <td>ROS 2 Humble, Jetson, DYNAMIXEL, Docker</td>
+                <td><strong>Jetson 실물 5DoF 로봇팔(OMX-F) 실행 계층 담당.</strong> 자체 ROS 2 제어 스택·Docker 배포 구성, 기동 불량 시 모터 알람(<code>hw_error 17</code>) 진단·자동 재부팅 반영, 자세별 중력 처짐(<code>-1.3°/-2.0°</code>) 및 I 게인 과부하 셧다운 경계 실측 확인</td>
+              </tr>
+              <tr>
+                <td><strong>IRONA</strong><br /><span style="color:var(--muted);font-size:0.78rem;">SSAFY 공통 · 팀 · 2026.07–08</span></td>
+                <td>Jetson Orin Nano, LLM, LoRA, Python</td>
+                <td><strong>엣지 음성 캡처 및 온디바이스 LLM 비교 벤치 설계·판정.</strong> 6조합(모델당 87건) 실측으로 4bit 양자화 품질 손상을 분리 확인해 <strong>Kanana-2-1.3B bf16(첫 문장 658 ms)</strong> 채택 권고, LoRA 학습·평가(홀드아웃 권고 유지율 <strong>25%→64%</strong>) 전달</td>
+              </tr>
+              <tr>
+                <td><strong>책잇다</strong><br /><span style="color:var(--muted);font-size:0.78rem;">SSAFY 관통 · 2인 · 2026.06</span></td>
+                <td>Django, DRF, Vue 3, LLM API</td>
+                <td>계정·도서·추천 백엔드 API 및 화면 구현. 정보나루 연동 카탈로그 확장(564→2,153권)·서울 도서관 355곳 적재, 후보 번호 제한으로 LLM 목록 외 추천 방지 및 외부 API 6시간 캐시 적용</td>
+              </tr>
+              <tr>
+                <td><strong>트랙 자율주행 모형차</strong><br /><span style="color:var(--muted);font-size:0.78rem;">H-Mobility · 팀 · 2024.07</span></td>
+                <td>ROS 2, YOLOv5, Camera·LiDAR</td>
+                <td>카메라·라이다·아두이노 하드웨어 세팅, 가변저항 조향 캘리브레이션, 원격 주행 이미지(1,308장) 수집 및 라이다·신호등·차선 우선순위 기반 제어 로직(10 Hz) 주행 튜닝</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="sub-label">학부 기계 · 시스템 설계 및 해석 프로젝트 (홍익대학교)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 24%;">프로젝트 · 기간</th>
+                <th style="width: 20%;">분야 · 도구</th>
+                <th>담당 역할 및 수행 내용 요약</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>AMR 높이조절 구동모듈</strong><br /><span style="color:var(--muted);font-size:0.78rem;">기계요소설계 · 3인 · 2023-2</span></td>
+                <td>하중·토크 계산, 피로·수명 설계</td>
+                <td>150 kg 플랫폼 링크 하중 경로 정리 → 구동각 0–30° 토크(4.03–6.36 N·m) 산출, DE-Goodman 피로 축(Ø25)·키 안전계수(2.06 &lt; 축 2.72)·베어링 수명(10,000 h 기준) 설계</td>
+              </tr>
+              <tr>
+                <td><strong>노인 낙상 방지 에어백</strong><br /><span style="color:var(--muted);font-size:0.78rem;">다학제설계 · 5인 · 2023-1</span></td>
+                <td>인플레이터 제작, MPU-6500</td>
+                <td>CO₂ 카트리지 인플레이터 제작 및 MPU-6500 낙상 판정 규칙(0.1 s 주기) 담당. 시제품 작동 확인 및 목표 전개시간(0.4초) 미달에 대한 유로 저항 원인 진단</td>
+              </tr>
+              <tr>
+                <td><strong>태양광 / LNG 냉열 IDC</strong><br /><span style="color:var(--muted);font-size:0.78rem;">전공설계 · 2022–23</span></td>
+                <td>CST, Ansys, 열교환기 설계</td>
+                <td><strong>태양광:</strong> 메타물질 흡수체 전자기 변수 스윕·Ansys 열해석(최저 38.4°C) / <strong>LNG 냉열:</strong> 15 MW 데이터센터 냉방부하 산정, 2차 냉매(Isobutane) 선정 및 쉘앤튜브 기화기(튜브 8,000개) 설계</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 김재현 (Jae Hyeon Kim) · Robotics &amp; AI Planning Engineer</span>
+      <div class="footer-links">
+        <a href="https://github.com/jaehy25n" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:wogus061@naver.com">Email</a>
+        <a href="assets/포트폴리오_김재현.pdf" download>PDF 다운로드</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
+    <div class="lightbox-box">
+      <button id="lightbox-close" class="lightbox-close" aria-label="닫기">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
