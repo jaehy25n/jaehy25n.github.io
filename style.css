@@ -272,11 +272,11 @@ code {
 }
 
 .stack-row {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 112px 1fr;
   align-items: baseline;
-  gap: 4px 10px;
-  margin-bottom: 7px;
+  gap: 0 12px;
+  margin-bottom: 8px;
   font-size: 0.86rem;
 }
 
@@ -284,7 +284,13 @@ code {
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--ink);
-  min-width: 106px;
+  white-space: nowrap;
+}
+
+.stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
 }
 
 .tag {
@@ -300,7 +306,7 @@ code {
   color: #9ca3af;
 }
 
-.stack-row .tag:last-child::after {
+.stack-tags .tag:last-child::after {
   content: "";
 }
 
