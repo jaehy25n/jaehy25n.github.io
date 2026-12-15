@@ -1,37 +1,11 @@
 (function () {
   const navPills = Array.from(document.querySelectorAll('.nav-pill'));
   const sections = Array.from(document.querySelectorAll('.section'));
-  const modeBtns = Array.from(document.querySelectorAll('.mode-btn'));
-  let currentMode = 'scroll'; // 'scroll' | 'tab'
-  let activeId = 'sec-jaispick';
 
   function setActiveNav(id) {
-    activeId = id;
     navPills.forEach((p) => {
       p.classList.toggle('active', p.dataset.target === id);
     });
-    if (currentMode === 'tab') {
-      sections.forEach((s) => {
-        s.classList.toggle('tab-active', s.id === id);
-      });
-    }
-  }
-
-  function setMode(mode) {
-    currentMode = mode;
-    document.body.classList.toggle('tab-mode', mode === 'tab');
-    modeBtns.forEach((b) => {
-      b.classList.toggle('active', b.dataset.mode === mode);
-    });
-    if (mode === 'tab') {
-      setActiveNav(activeId);
-      const targetEl = document.getElementById(activeId);
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    } else {
-      sections.forEach((s) => s.classList.remove('tab-active'));
-    }
   }
 
   navPills.forEach((pill) => {
@@ -46,14 +20,9 @@
     });
   });
 
-  modeBtns.forEach((btn) => {
-    btn.addEventListener('click', () => setMode(btn.dataset.mode));
-  });
-
-  // Scroll spy for scroll mode
+  // Scroll spy
   const observer = new IntersectionObserver(
     (entries) => {
-      if (currentMode !== 'scroll') return;
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           setActiveNav(entry.target.id);
